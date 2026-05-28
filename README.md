@@ -1,70 +1,125 @@
-# Getting Started with Create React App
+# Student Attendance Management System
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+A full-stack web application for managing student attendance, course sessions, and attendance reports — with role-based access for admins, instructors, and students.
 
-## Available Scripts
+---
 
-In the project directory, you can run:
+## Overview
 
-### `npm start`
+This system provides a streamlined solution for educational institutions to track and manage student attendance across courses and sessions. Each role has a tailored experience: admins oversee the entire platform, instructors manage their courses and mark attendance, and students view their own records.
 
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
+---
 
-The page will reload when you make changes.\
-You may also see any lint errors in the console.
+## Tech Stack
 
-### `npm test`
+- **Frontend** — React.js
+- **Styling** — CSS3
+- **Package Manager** — npm
 
-Launches the test runner in the interactive watch mode.\
-See the section about [running tests](https://facebook.github.io/create-react-app/docs/running-tests) for more information.
+---
 
-### `npm run build`
+## Getting Started
 
-Builds the app for production to the `build` folder.\
-It correctly bundles React in production mode and optimizes the build for the best performance.
+### Prerequisites
 
-The build is minified and the filenames include the hashes.\
-Your app is ready to be deployed!
+- Node.js v16 or higher
+- npm v8 or higher
 
-See the section about [deployment](https://facebook.github.io/create-react-app/docs/deployment) for more information.
+### Installation
 
-### `npm run eject`
+Clone the repository and install dependencies:
 
-**Note: this is a one-way operation. Once you `eject`, you can't go back!**
+```bash
+git clone https://github.com/AliIsmail122/student-attendance-management-system.git
+cd student-attendance-management-system
+npm install
+```
 
-If you aren't satisfied with the build tool and configuration choices, you can `eject` at any time. This command will remove the single build dependency from your project.
+### Running the App
 
-Instead, it will copy all the configuration files and the transitive dependencies (webpack, Babel, ESLint, etc) right into your project so you have full control over them. All of the commands except `eject` will still work, but they will point to the copied scripts so you can tweak them. At this point you're on your own.
+```bash
+npm start
+```
 
-You don't have to ever use `eject`. The curated feature set is suitable for small and middle deployments, and you shouldn't feel obligated to use this feature. However we understand that this tool wouldn't be useful if you couldn't customize it when you are ready for it.
+Opens at [http://localhost:3000](http://localhost:3000). The page reloads automatically on file changes.
 
-## Learn More
+### Running Tests
 
-You can learn more in the [Create React App documentation](https://facebook.github.io/create-react-app/docs/getting-started).
+```bash
+npm test
+```
 
-To learn React, check out the [React documentation](https://reactjs.org/).
+Launches the test runner in interactive watch mode.
 
-### Code Splitting
+### Production Build
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/code-splitting](https://facebook.github.io/create-react-app/docs/code-splitting)
+```bash
+npm run build
+```
 
-### Analyzing the Bundle Size
+Outputs an optimized, minified build to the `build/` folder — ready for deployment.
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size](https://facebook.github.io/create-react-app/docs/analyzing-the-bundle-size)
+---
 
-### Making a Progressive Web App
+## Roles & Access
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app](https://facebook.github.io/create-react-app/docs/making-a-progressive-web-app)
+| Role | Capabilities |
+|---|---|
+| Admin | Manage users, courses, and system settings |
+| Instructor | Create sessions, mark and review attendance |
+| Student | View personal attendance records and reports |
 
-### Advanced Configuration
+---
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/advanced-configuration](https://facebook.github.io/create-react-app/docs/advanced-configuration)
+## Project Structure
 
-### Deployment
+```
+src/
+├── components/
+│   ├── Attendence.jsx      # Attendance tracking view
+│   ├── Dashboard.jsx       # Main dashboard for overview and stats
+│   ├── Navbar.jsx          # Top navigation bar
+│   └── Students.jsx        # Student listing and management
+├── App.js                  # Root component and routing
+├── App.css                 # Global app styles
+├── index.js                # Application entry point
+├── index.css               # Base styles
+├── items.js                # Static data and constants
+├── TableContents.js        # Table rendering logic
+├── reportWebVitals.js      # Performance monitoring
+└── setupTests.js           # Test configuration
+```
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/deployment](https://facebook.github.io/create-react-app/docs/deployment)
+---
 
-### `npm run build` fails to minify
+## Scripts Reference
 
-This section has moved here: [https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify](https://facebook.github.io/create-react-app/docs/troubleshooting#npm-run-build-fails-to-minify)
+| Command | Description |
+|---|---|
+| `npm start` | Start development server |
+| `npm test` | Run test suite |
+| `npm run build` | Build for production |
+
+---
+
+## Deployment
+
+Build the app with `npm run build`, then serve the contents of the `build/` folder using any static hosting provider (Vercel, Netlify, GitHub Pages, etc.).
+
+Refer to the [Create React App deployment docs](https://facebook.github.io/create-react-app/docs/deployment) for platform-specific guides.
+
+---
+
+## Contributing
+
+1. Fork the repository
+2. Create a feature branch: `git checkout -b feature/your-feature`
+3. Commit your changes: `git commit -m "Add your feature"`
+4. Push to the branch: `git push origin feature/your-feature`
+5. Open a Pull Request
+
+---
+
+## License
+
+This project is licensed under the MIT License.
